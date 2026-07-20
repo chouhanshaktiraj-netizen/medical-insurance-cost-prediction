@@ -165,3 +165,4 @@ Overall, this project provides a simple yet effective approach for insurance cos
 
 Integrated M.Tech in Artificial Intelligence
 VIT Bhopal University
+GitHub: https://github.com/chouhanshaktiraj-netizen
